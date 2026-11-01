@@ -1,0 +1,17 @@
+# Signal: 6-month momentum (skip=1)
+# Date: 2026-11-01
+# Universe: 503 stocks
+# Top N: 10
+# Min Market Cap: None
+# Price Data Range: 2016-05-01 to 2026-10-01
+index,Ticker,Momentum (%),Monthly Vol (%),Ann. Vol (%),Weight (%),Company,Sector,Industry
+0,MRNA,279.0748232604925,64.91455680745736,224.87062108266454,4.81544904080788,Moderna,Health Care,Biotechnology
+1,DELL,229.31590829263996,38.75601858303837,134.25478656981204,8.06565668357239,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals"
+2,MU,215.31902754674599,39.74917023657997,137.69516481692224,7.864132469997309,Micron Technology,Information Technology,Semiconductors
+3,AMD,200.72262291265184,33.33787238403304,115.48577757078519,9.376505396386769,Advanced Micro Devices,Information Technology,Semiconductors
+4,SNDK,173.85178661885874,41.356678751976204,143.26373766145403,7.558458506487349,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals"
+5,INTC,172.44504973239637,49.71037162350429,172.2017786300792,6.288280093346509,Intel,Information Technology,Semiconductors
+6,CRWD,171.25329527071727,22.981862250897773,79.61150614220837,13.60171499160073,CrowdStrike,Information Technology,Systems Software
+7,HPE,169.79839197492032,16.78385487310541,58.140978774162114,18.624609344891347,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals"
+8,MRVL,166.94342518113893,35.00815473638801,121.27180536531412,8.92914072926059,Marvell Technology,Information Technology,Semiconductors
+9,PANW,147.82309094778475,21.013150847182303,72.79168978885748,14.876052743649124,Palo Alto Networks,Information Technology,Systems Software
