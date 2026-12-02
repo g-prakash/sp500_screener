@@ -1,0 +1,17 @@
+# Signal: 6-month momentum (skip=1)
+# Date: 2026-12-02
+# Universe: 503 stocks
+# Top N: 10
+# Min Market Cap: None
+# Price Data Range: 2016-06-01 to 2026-11-01
+index,Ticker,Momentum (%),Monthly Vol (%),Ann. Vol (%),Weight (%),Company,Sector,Industry
+0,MRNA,382.62953384547507,62.21085750012124,215.50473194527467,2.9165416380908056,Moderna,Health Care,Biotechnology
+1,OKTA,182.74270356938592,24.512199548376334,84.9127500461094,7.4020512064759085,"Okta, Inc.",Information Technology,Application Software
+2,CRWD,124.7268582620583,25.207681532842358,87.32197031179736,7.197828011435467,CrowdStrike,Information Technology,Systems Software
+3,CRL,115.25423790770444,10.896698770066294,37.74727180905623,16.650965587748683,Charles River Laboratories,Health Care,Life Sciences Tools & Services
+4,PANW,104.03188722587879,23.520414871580435,81.47710714535184,7.714173292906952,Palo Alto Networks,Information Technology,Systems Software
+5,DELL,103.68024480078147,43.18755953929275,149.60609475392195,4.201222717281806,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals"
+6,VEEV,100.65396486868563,14.508260310382722,50.25808797403577,12.506017424473063,Veeva Systems,Health Care,Health Care Technology
+7,HPE,92.53015917603061,21.320327302724333,73.85578024463292,8.510214391373466,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals"
+8,ILMN,86.20010215466888,16.114591461468105,55.82258230895673,11.259395354470083,"Illumina, Inc.",Health Care,Life Sciences Tools & Services
+9,RVTY,81.44580491028582,8.38388275030835,29.042621776468714,21.641590375743757,Revvity,Health Care,Health Care Equipment
